@@ -4,9 +4,9 @@ Depends: mobilesubstrate, preferenceloader, firmware (>= 11.0)
 Replaces: org.thebigboss.camelapsedplus
 Conflicts: org.thebigboss.camelapsedplus
 Provides: org.thebigboss.camelapsedplus
-Version: 1.0.0
+Version: 1.0.2
 Architecture: iphoneos-arm
-Description: Add sub-seconds to an elapsed time when recording a video in iOS Camera app.
+Description: Adds sub-seconds to an elapsed time when recording a video in iOS Camera app.
 Author: PoomSmart
 Maintainer: PoomSmart
 Section: Tweaks
